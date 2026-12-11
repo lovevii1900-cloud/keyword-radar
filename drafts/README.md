@@ -5,10 +5,15 @@
 ```
 雷达发现高分词 → generate_tasks.py 建 "新词建页" 任务
     → generate_draft.py 生成 HTML 草稿 → drafts/<slug>.html
-    → 用户审阅（手机看）→ 批准 → 手动部署到 modelpixlab.com
+    → Muse 按审稿标准代审 → 通过则 scripts/publish_draft.py 自动发布到 modelpixlab.com
 ```
 
-**铁律：AI 只起草，用户批准后才发布。脚本永不自动发布。**
+**现行规则（2026-10-20 用户授权，取代旧铁律）：用户把审稿权交给了 Muse。
+审稿标准：(1)英文无拼写语法错误；(2)不编造事实——价格/规格/日期等关键断言必须可核验，
+无法核验的不发布；(3)格式与现有页面一致（模板 header/footer、FAQPage+BreadcrumbList schema、内链有效）。
+通过的由 `scripts/publish_draft.py` 经 GitHub Contents API 推送到 lovevii1900-cloud/modelpixlab
+（含 sitemap 更新与 live URL 验活），Cloudflare Pages 自动部署。不通过的标记 rejected 并记原因，
+不发布。旧铁律"AI 只起草、用户批准后才发布"已废止。
 
 ## 运行
 
@@ -40,11 +45,14 @@ python3 scripts/generate_draft.py --brief brief.json
 
 ## 状态流转 (drafts/index.json)
 
-`pending_review` → `approved` → `published`（或 `rejected`）
+`pending_review` → `published`（或 `rejected`）
 
 - `generate_draft.py` 只创建 `pending_review`
-- 用户说"批准"后，parent agent 改 `approved` 并部署
-- 部署验证 live URL 后改 `published`，填 `published_url`
+- 2026-10-20 起用户授权 Muse 代审：按质量规则逐一审稿，通过的执行
+  `scripts/publish_draft.py --slug <slug>` 发布（推送到 lovevii1900-cloud/modelpixlab，
+  更新 sitemap 并验活 live URL），状态改为 `published`，填 `published_url`；
+  不通过的改为 `rejected` 并记录原因
+- 每日发布结果记入 `~/workspace/goals/website-seo-improvement/hidden_files/draft-publish-log.md`
 
 ## 质量规则
 

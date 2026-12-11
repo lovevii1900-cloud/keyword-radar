@@ -4,7 +4,8 @@ SEO Phase 2 — 草稿生成 (Draft Generation)
 - 读取 tasks.json，找 pending 的 new_page（新词建页）任务
 - 为每个任务生成完整的 HTML 页面草稿，严格匹配 modelpixlab.com 现有页面模板
 - 输出: drafts/<keyword-slug>.html + drafts/index.json
-- 只生成草稿，绝不发布（发布需要用户明确批准）
+- 草稿生成后由 Muse 按审稿标准代审（用户 2026-10-20 授权），通过的经
+  scripts/publish_draft.py 发布到 modelpixlab.com，不再等用户逐一批准
 
 两种模式:
 1. 自动模式 (默认): 从 data.json + Wikipedia/official 源自动研究组装

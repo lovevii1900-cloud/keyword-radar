@@ -193,6 +193,62 @@ ${d.map(x => `
 document.getElementById('modalBackdrop').classList.add('open');
 }
 
+function esc(s) {
+return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function renderNewSites() {
+const ns = DATA.channels.new_sites;
+const host = document.getElementById('nsGroups');
+const note = document.getElementById('nsNote');
+if (!ns || !ns.items) {
+host.innerHTML = '<div class="kanban-empty">新站榜数据暂未抓到，明天 08:36 自动更新后回来看看。</div>';
+note.textContent = '';
+return;
+}
+const src = ns.sources || {};
+const sDate = (src.stringers && src.stringers.date) || '';
+const sMonth = (src.sitedata && src.sitedata.month) || '';
+note.textContent = `Stringers 为 App 赛道榜（${sDate}，找品类用，不是网站关键词）· SiteData 为 ${sMonth} 月最快涨站榜，流量为估算值，增长率别当真`;
+const tracks = ns.items.filter(i => i.source === 'stringers' && i.kind === 'track');
+const birds = ns.items.filter(i => i.source === 'stringers' && i.kind === 'early_bird');
+const domains = ns.items.filter(i => i.source === 'sitedata');
+
+const trackCard = t => `
+<div class="ns-card">
+<div class="ns-head"><span class="ns-name">${esc(t.term_cn || t.term)}</span>${t.revenue_monthly ? `<span class="ns-rev">${esc(t.revenue_monthly)}</span>` : ''}</div>
+<div class="ns-title">${esc(t.title || '')}</div>
+<div class="ns-desc">${esc(t.desc || '')}</div>
+<div class="ns-meta">${t.leader ? `领头 ${esc(t.leader)} · ` : ''}${t.makers != null ? `${t.makers} 个产品在做 · ` : ''}${t.earning != null ? `${t.earning} 个在赚钱` : ''}</div>
+${(t.top_apps || []).length ? `<div class="ns-apps">${t.top_apps.map(a => `<a href="${esc(a.url || '#')}" target="_blank" rel="noopener">${esc(a.name)} ${esc(a.revenue || '')}</a>`).join('')}</div>` : ''}
+<a class="ns-link" href="${esc(t.url || '#')}" target="_blank" rel="noopener">在 Stringers 上看 ↗</a>
+</div>`;
+
+const birdCard = b => `
+<div class="ns-card">
+<div class="ns-head"><span class="ns-name">${esc(b.term_cn || b.term)}</span>${b.revenue_monthly ? `<span class="ns-rev">${esc(b.revenue_monthly)}</span>` : ''}</div>
+<div class="ns-desc">${esc(b.desc || '')}</div>
+<div class="ns-meta">${b.days_since_launch != null ? `上线 ${b.days_since_launch} 天` : ''}</div>
+<a class="ns-link" href="${esc(b.url || '#')}" target="_blank" rel="noopener">在 Stringers 上看 ↗</a>
+</div>`;
+
+const domainCard = d => `
+<div class="ns-card">
+<div class="ns-head"><span class="ns-rank">#${d.rank || ''}</span><span class="ns-name">${esc(d.domain || d.term_cn)}</span>${d.traffic_estimated ? `<span class="ns-est">估算值</span>` : ''}</div>
+<div class="ns-title">${esc(d.title || '')}</div>
+<div class="ns-desc">${esc(d.desc || '')}</div>
+<div class="ns-meta">10 月流量 ${esc(d.traffic_oct || '—')} · 9 月 ${esc(d.traffic_sep || '—')} · 增长 ${esc(d.growth_rate || '—')}</div>
+<div class="ns-meta">DR ${d.domain_rating != null ? d.domain_rating : '—'} · 注册 ${esc(d.reg_date || '—')}</div>
+${d.flag ? `<div class="ns-flag">⚠️ ${esc(d.flag)}</div>` : ''}
+<a class="ns-link" href="${esc(d.url || '#')}" target="_blank" rel="noopener">打开网站 ↗</a>
+</div>`;
+
+host.innerHTML = `
+${tracks.length ? `<h2 class="ns-group-title">📱 Stringers 赛道榜 <span class="ns-group-date">${esc(sDate)}</span></h2><div class="ns-grid">${tracks.map(trackCard).join('')}</div>` : ''}
+${birds.length ? `<h2 class="ns-group-title">🐣 Stringers Early Bird <span class="ns-group-date">${esc(sDate)}</span></h2><div class="ns-grid">${birds.map(birdCard).join('')}</div>` : ''}
+${domains.length ? `<h2 class="ns-group-title">🚀 SiteData 最快涨站 <span class="ns-group-date">${esc(sMonth)} 月榜</span></h2><div class="ns-grid">${domains.map(domainCard).join('')}</div>` : ''}`;
+}
+
 function renderDaily(keywords) {
 const cards = document.getElementById('dailyCards');
 const top = [...keywords].sort((a, b) => b.score - a.score)[0];
@@ -220,6 +276,10 @@ renderTable(DATA.channels.ai_tools.keywords);
 document.getElementById('view-games').classList.add('active');
 document.getElementById('channelTitle').textContent = '游戏词';
 renderTable(DATA.channels.games.keywords, 'kwBodyGames');
+} else if (ch === 'new_sites') {
+document.getElementById('view-new_sites').classList.add('active');
+document.getElementById('channelTitle').textContent = '新站榜';
+renderNewSites();
 }
 // close sidebar on mobile
 document.getElementById('sidebar').classList.remove('open');

@@ -170,6 +170,26 @@ body {
 .daily-card .dc-num { font-size: 30px; font-weight: 800; }
 .daily-card .dc-label { font-size: 13px; color: var(--muted); margin-top: 4px; }
 
+/* New sites board */
+.ns-note { font-size: 12px; color: var(--muted); background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; line-height: 1.7; }
+.ns-group-title { font-size: 16px; margin: 18px 0 12px; }
+.ns-group-title:first-child { margin-top: 0; }
+.ns-group-date { font-size: 12px; color: var(--muted); font-weight: 400; margin-left: 6px; }
+.ns-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.ns-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+.ns-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.ns-rank { font-weight: 800; color: var(--orange); }
+.ns-name { font-size: 15px; font-weight: 700; }
+.ns-rev { margin-left: auto; font-size: 13px; font-weight: 700; color: #2e7d43; background: var(--green-bg); padding: 3px 10px; border-radius: 12px; white-space: nowrap; }
+.ns-est { font-size: 11px; color: var(--muted); background: #eef0f3; padding: 2px 8px; border-radius: 10px; }
+.ns-title { font-size: 13px; font-weight: 600; margin-top: 8px; }
+.ns-desc { font-size: 13px; color: var(--muted); line-height: 1.7; margin-top: 6px; }
+.ns-meta { font-size: 12px; color: var(--muted); margin-top: 8px; line-height: 1.6; }
+.ns-apps { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ns-apps a { font-size: 12px; background: #faf8f4; border: 1px solid var(--border); border-radius: 8px; padding: 4px 9px; color: var(--text); text-decoration: none; }
+.ns-flag { font-size: 12px; color: #c04545; background: var(--red-bg); border-radius: 8px; padding: 6px 10px; margin-top: 10px; }
+.ns-link { display: inline-block; font-size: 12px; color: var(--blue); margin-top: 10px; text-decoration: none; }
+
 /* Task kanban */
 .kanban { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: start; }
 .kanban-col { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; min-height: 180px; }

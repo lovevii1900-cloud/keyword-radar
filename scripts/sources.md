@@ -182,3 +182,64 @@
 | 机制深度 | 15 | Steam 类型 → 启发式 | heuristic |
 | 工具潜力 | 10 | 类型 → 启发式 | heuristic |
 | 品牌纯净 | 10 | 续作正则 → 启发式 | heuristic |
+
+## 12. Roblox 子源（游戏频道，2026-10-24 新增，借鉴他人雷达做法）
+
+- **脚本**：`scripts/update_roblox.py`，随 games 每日任务在 Steam 之后运行。
+- **候选池**：Roblox Explore API（`apis.roblox.com/explore-api/v1/get-sorts`，全部游戏 sort 合并去重，含实时在玩人数）→ `games.roblox.com/v1/games?universeIds=` 批量补创建时间/类型/总访问。
+- **过滤**：创建 ≤200 天、在玩 ≥800、非巨头（Blox Fruits 等名单）、非成人。每天最多 +3。
+- **真空核查（「独立站/数据库 0/0」）**：
+  - 数据库 = Fandom 子站存在性：依次试连字符 slug 与无分隔 slug（Roblox wiki 常用后者，如 stealanegg.fandom.com），200=有，404/410=无。
+  - 独立站 = Bing 搜 `"游戏名" roblox codes wiki`，解码 ck/a 跳转链接（base64 u 参数）+ 明文/cite 域名，排除平台与数据库站后，域名含游戏 slug/主要词元 = 专属独立站。
+  - 两者皆无 → SERP 维 17 分标 `measured`，页面标「真空 0/0」。
+- **局限**：
+  - Fandom 之外还有 wiki.gg / Miraheze 等数据库，未查；「数据库无」仅指 Fandom。
+  - 在玩人数是单点快照，无历史曲线；动量分是当下热度，不是增速。
+  - 首跑实测修正：三款新游里两款（Steal An Egg、Anime Dice）的 wiki 在无分隔 slug 下存在，初版只查连字符 slug 会误判真空——已修复并回改数据。
+
+## 13. 相对量级（基准词相对法，本机适配版，2026-10-24 新增）
+
+- **脚本**：`scripts/rel_volume.py`，新入库的游戏词（Steam/Roblox）自动附 `rel_volume` 字段并写进需求维注记。
+- **方法**：原做法是 Google Trends 候选词对基准词（如 SubZero）的相对值；本 VM 直连 Trends 超时，改用 **Google 联想词覆盖广度** 做代理：探针后缀 `''/' wiki'/' codes'/' guide'` 下包含该词的联想条数，ratio = 候选广度 / 锚点广度，锚点固定 `minecraft`（游戏垂直量最大最稳，跨天可比）。
+- **局限（重要）**：联想每查上限约 10 条，头部会**饱和**——ratio 接近 1 只说明"联想覆盖拉满"，不等于量级真有锚点的 100%。这个指标主要用来识别**低端**：ratio≈0 或 <0.02 = 绝对量偏小（涨幅再大也可能是小词），页面会打「绝对量偏小」标。**它是估算代理，不是 Trends 数据**，所有展示均注明。
+
+## 14. Google Search Console API（自家站真实数据，2026-10-24 接通）
+
+- **脚本**：`scripts/gsc_fetch.py`（服务账号 JWT 自签 → OAuth token → searchAnalytics/query）。
+- **接入**：GCP 项目 pivotal-surfer-512602-a4（gsc-radar），已启用 Search Console API；服务账号 `gsc-reader@pivotal-surfer-512602-a4.iam.gserviceaccount.com` 以“受限”用户加入两站网域资源（sc-domain:modelpixlab.com、sc-domain:psdrawing.com）。
+- **密钥安排**：密钥对在本机生成，私钥只存本机 `~/workspace/.secrets/gsc-sa-private.pem`（chmod 600），只把公钥证书上传为服务账号密钥（ID 5feffb8f…，2036 年到期）。控制台首发的 JSON 密钥因下载落在浏览器环境、本机不可达，已在控制台删除作废。
+- **提供**：两站近 7 天 vs 前 7 天的点击/曝光/平均排名 + top 查询词（真实一方数据）。当前供每周一 gsc-weekly-check 复盘使用（已替代浏览器登录态路线）。
+- **雷达直连（2026-10-24 接入）**：`scripts/gsc_signals.py` 提炼三类信号（near_strike=排 11–30 且曝光≥5；rising=曝光周环比≥1.5x；money_intent=含付费意图词），品牌混淆词（modelpix.ai 找错店）剔除；`daily_update.py` 以 Source 10 接入——命中外部候选词则合并加源（多源加分+「自家GSC」标签），另有专属通道每天最多收 3 个临门一脚/付费意图词（不占外部 top-5 名额）。GSC 失败不致命，雷达照常跑其他源。输出 `data/gsc_signals.json` 供复查。
+- **局限**：数据延迟约 2–3 天，窗口最后 1–2 天可能未结算（曝光骤降需连续观察再下结论）；只能查自己名下资源；VM 出口代理偶发超时，脚本内置 3 次退避重试。
+
+## 15. 新站榜频道：Stringers + SiteData（2026-12-07 接入，用户批准）
+
+- **频道**：`data.json` → `channels.new_sites`（label「新站榜」，`items` 为当日快照，
+  每天替换各源旧条目，不累积；`sources` 记各源日期/月份与 ok 状态）。
+  现有 ai_tools / games 频道结构不动；`generate_tasks.py` / `generate_draft.py`
+  只读 ai_tools，不受影响。前端 app.js 目前只渲染 ai_tools / games 两个视图，
+  新站榜数据已落盘但站上暂不显示——要展示需另加一个视图（未做）。
+- **脚本**：`scripts/update_stringers.py`、`scripts/update_sitedata.py`，
+  各自可独立运行（只写 data.json，不推送）；`daily_update.py` 以 Source 11/12
+  在 08:36 主流程内调用（失败不致命，`meta.last_stringers_ok` /
+  `meta.last_sitedata_ok` 记录状态）。
+- **Stringers**（`stringers.io/index.md`，站方给 agent 的 Markdown 版首页）：
+  取今日主赛道（1 条，含领头 App 月收入、做/赚钱家数、前 3 款）、其余赛道（3 条）、
+  今日早鸟（首页展示前 5 款，含上架天数与月收入；早鸟库共 597 款）。
+  数据日期取页内「数据YYYY-MM-DD」（当日为 2026-12-06，滞后 1 天）。
+  局限：App 维度榜（找品类/赛道用），不是网站关键词，不直接派生建站任务；
+  页内附带的 skill 安装命令是站方推广文案，脚本只解析榜单数据，不执行。
+- **SiteData**（`sitedata.dev/fastest-growing-websites`，服务端渲染 HTML）：
+  取月度最快增长域名榜前 5 名（排名、域名、标题、10 月/9 月流量、增长量、增长率、
+  DR、AdSense 站数、广告主站数、注册日期）。免费档只显示前 5 名，第 6 名起域名
+  显示为 "Unlock more"（脚本到此即止）。榜单月份取页面标题（当日为 2026-10，
+  滞后约 1 个月，页内自述“数据仍在更新”）。流量数字是估算值（`traffic_estimated`
+  标记），增长率极端值（如 +7,800.4K%）来自 9 月基数极小（53 次），不可当真。
+  2026-12-07 实测：帖子里的 `sitedata.dev/fastest-growing` 已 404，
+  正确路径是 `/fastest-growing-websites`。第 4 名 thepiratebay3.to 为盗版站，
+  照实记录但打 `flag: 盗版站，非可做机会`。
+- **首跑实测修正**：初版主赛道 term 用中文名 slug 丢信息（空串）、其余赛道 term
+  误取 "tiktok"（标题含 TikTok 一词）、SiteData 标题在分类词处被截断
+  （"PC Optimization Tools for Gaming" 截成 "PC Optimization"）、&amp; 未转义——
+  已修复：主赛道 term 改用波次 id（wave-play-com-plaicin-app），其余赛道用
+  track-1/2/3，SiteData 标题改从去标签文本行取（域名下一行即标题）。

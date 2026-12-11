@@ -355,6 +355,17 @@ def main():
         demand = guide_demand(info['name'])
         total, dims = score_game(info['name'], info, demand)
         entry = build_entry(term, info['name'], info, total, dims, demand, src_tag)
+        # 相对量级（联想广度对锚点估算，借鉴基准词相对法；失败不阻塞主流程）
+        try:
+            import rel_volume
+            rv = rel_volume.measure(info['name'])
+            if rv:
+                entry['rel_volume'] = rv
+                entry['score_detail']['demand']['note'] += rel_volume.note_suffix(rv)
+                if rv['ratio'] < 0.02:
+                    entry['tags'].append({'text': '绝对量偏小', 'type': 'warn'})
+        except Exception as e:
+            log(f"rel_volume failed: {e}")
         ch['keywords'].append(entry)
         existing.add(term)
         added += 1

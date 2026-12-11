@@ -5,8 +5,11 @@ SEO 自动运营 — 机会→任务流水线 (Phase 1)
 - score >= 60 且无对应任务 → 新建 "🎯 新词建页" 任务（待处理）
 - 40 <= score < 60 且无对应任务 → 新建 "👀 观察" 任务（待处理）
 - 已有任务保留（不覆盖状态：用户可能已在看板上标记进行中/已完成）
-- 写 tasks.json，git commit；有 GITHUB_TOKEN 则 push
-只读采集，不对外发布任何内容。
+- 写 tasks.json，git commit；经 GitHub Contents API 推送（与 daily_update.py 同源的
+  custom.github 凭证，不用明文 token、不依赖 GITHUB_TOKEN 环境变量）；
+  推送失败返回非 0，不得静默跳过——2026-10-18 至 2026-11-18 期间旧逻辑因
+  GITHUB_TOKEN 从未设置而每天跳过 push，线上 tasks.json 停在 10 月 18 日的 7 条、
+  本地已积到 297 条，教训就是静默跳过。
 """
 import json
 import os
@@ -128,19 +131,58 @@ def main():
         return 1
     log("已 commit")
 
-    # push（需要 GITHUB_TOKEN）
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        log("未设置 GITHUB_TOKEN，跳过 push（本地已提交）")
-        return 0
-    r = run(["git", "push",
-             f"https://{token}@github.com/lovevii1900-cloud/keyword-radar.git",
-             "main"])
+    # push：经 GitHub Contents API（与 daily_update.py 同源的 custom.github 凭证），
+    # 不再依赖从未配过的 GITHUB_TOKEN 环境变量。失败必须返回非 0，禁止静默跳过。
+    try:
+        ok = _push_via_api("tasks.json", f"chore: 每日任务更新 ({today})，新增 {new_count} 个")
+        if ok:
+            log("已 push 到 GitHub（API）")
+            return 0
+        log("API push 失败，尝试 git push 兜底")
+    except Exception as e:
+        log(f"API push 异常: {e}，尝试 git push 兜底")
+    r = run(["git", "push", "origin", "main"])
     if r.returncode != 0:
         log(f"git push 失败: {r.stderr.strip()[-300:]}")
         return 1
     log("已 push 到 GitHub")
     return 0
+
+
+def _push_via_api(path, message):
+    """Update a repo file via GitHub Contents API using the custom.github connector.
+
+    与 scripts/daily_update.py 的同名函数一致：不接触明文 token。
+    """
+    import base64
+    import sys
+    import urllib.request
+    sys.path.insert(0, "/opt/muse/skills/custom-connector-setup/bin")
+    from dynamic_credentials import add_surrogate_to_request, read_json_response
+
+    owner, repo, branch = "lovevii1900-cloud", "keyword-radar", "main"
+    base = f"https://api.github.com/repos/{owner}/{repo}/contents/{path}"
+
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *args):
+            raise RuntimeError("redirect refused")
+
+    opener = urllib.request.build_opener(NoRedirect())
+    # 1. Get current SHA
+    req = urllib.request.Request(f"{base}?ref={branch}")
+    add_surrogate_to_request(req, "custom.github", allowed_hosts=["api.github.com"])
+    with opener.open(req, timeout=30) as resp:
+        sha = read_json_response(resp)["sha"]
+    # 2. Push new content
+    with open(os.path.join(REPO_DIR, path), "rb") as f:
+        content = base64.b64encode(f.read()).decode()
+    body = json.dumps({"message": message, "content": content, "sha": sha, "branch": branch}).encode()
+    req = urllib.request.Request(base, data=body, method="PUT",
+                                 headers={"Content-Type": "application/json"})
+    add_surrogate_to_request(req, "custom.github", allowed_hosts=["api.github.com"])
+    with opener.open(req, timeout=30) as resp:
+        result = read_json_response(resp)
+        return bool(result.get("commit"))
 
 
 if __name__ == "__main__":

@@ -14,6 +14,8 @@
 8. GitHub Search API — 近 45 天创建的 AI 图像/视频生成仓库（unauthenticated）
 9. Reddit — 403 被墙，不可用
 10. Sitemap 盯梢（哥飞方法）— 7 个同行 AI 工具站 sitemap diff，新上架工具页提词
+11. 自家站 GSC（2026-10-24 接通）— 两站真实查询词：临门一脚（排 11–30）、
+    曝光上涨、付费意图三类信号；品牌混淆词剔除；失败不致命
 
 每条关键词必须能追溯到至少一个真实来源（sources 字段）。
 任一来源失败不影响其他来源；全部失败则保持数据不变，只记日志。
@@ -468,6 +470,18 @@ def score_keyword(term, src_info):
         # 同行工具站新上架的工具页 = 对方编辑认为值得收录，趋势给中等启发式分
         dims['trend'] = (10, 'heuristic',
                          f'{info.get("spotted_on", "")} 新上架工具页（sitemap diff 实测）')
+    elif src == 'own_gsc':
+        # 自家站真实查询数据 = 实测
+        sigs = info.get('gsc_signals', [])
+        if 'rising' in sigs:
+            p = info.get('gsc_prev_impressions', 0) or 1
+            ratio = (info.get('gsc_impressions', 0) or 0) / p
+            dims['trend'] = (16, 'measured', f'自家站周曝光 {ratio:.1f}x 上涨（GSC 实测）')
+        elif 'near_strike' in sigs:
+            dims['trend'] = (10, 'measured',
+                             f'自家站已排第 {info.get("gsc_position")} 位，临门一脚（GSC 实测）')
+        else:
+            dims['trend'] = (6, 'measured', '自家站有曝光的真实查询词（GSC 实测）')
     else:
         dims['trend'] = (0, 'unknown', '无趋势数据源')
 
@@ -490,6 +504,21 @@ def score_keyword(term, src_info):
         demand = 18
         dims['demand'] = (demand, 'measured',
                           f'Google 联想返回的真实用户搜索词（父词 {info.get("parent", "")}）')
+    elif src == 'own_gsc':
+        # 自家站曝光 = 实测需求
+        imp = info.get('gsc_impressions', 0) or 0
+        if imp >= 50:
+            base_d = 16
+        elif imp >= 20:
+            base_d = 12
+        elif imp >= 5:
+            base_d = 8
+        else:
+            base_d = 5
+        demand = min(20, base_d + (3 if n_src >= 2 else 0))
+        dims['demand'] = (demand, 'measured',
+                          f'自家站近 7 天曝光 {imp} 次（GSC 实测）'
+                          + (f'，另有 {n_src - 1} 个外部来源提及' if n_src >= 2 else ''))
     else:
         dims['demand'] = (demand, 'heuristic',
                           f'{n_src} 个来源提及' + (f'，增长 {gm:.1f}x' if gm else ''))
@@ -517,6 +546,11 @@ def score_keyword(term, src_info):
     elif src == 'sitemap-watch':
         dims['buildable'] = (11, 'heuristic',
                              f'同行已做成工具页（{info.get("spotted_on", "")}），可对标建页')
+    elif src == 'own_gsc':
+        if 'near_strike' in info.get('gsc_signals', []):
+            dims['buildable'] = (13, 'measured', '已有排名的真实搜索词，做针对页可推前 10')
+        else:
+            dims['buildable'] = (8, 'heuristic', '自家站真实查询词，可做内容页承接')
     else:
         dims['buildable'] = (0, 'unknown', '类型不明')
 
@@ -525,6 +559,8 @@ def score_keyword(term, src_info):
         dims['monetize'] = (7, 'heuristic', '工具类有明确付费意愿')
     elif src == 'huggingface':
         dims['monetize'] = (5, 'heuristic', '模型名主要吃内容/评测流量')
+    elif src == 'own_gsc' and info.get('gsc_money'):
+        dims['monetize'] = (8, 'heuristic', '含付费意图词（alternative/pricing/vs…），赚钱线直连')
     else:
         dims['monetize'] = (0, 'unknown', '变现路径不明')
 
@@ -550,13 +586,16 @@ def build_entry(term, src_info, total, dims):
     info = src_info.get('data', {})
     src = src_info.get('primary', 'rainbowsea')
 
-    # heat：RainbowSea 用增长倍数换算；HF 用下载量换算
+    # heat：RainbowSea 用增长倍数换算；HF 用下载量换算；自家 GSC 用曝光换算
     gm = info.get('gm', 0) or 0
     if gm:
         heat = max(50, min(5000, int(gm * 150)))
+    elif info.get('downloads'):
+        heat = max(50, min(5000, int((info.get('downloads') or 0) / 50)))
+    elif info.get('gsc_impressions'):
+        heat = max(50, min(5000, int(info['gsc_impressions'] * 20)))
     else:
-        dls = info.get('downloads', 0) or 0
-        heat = max(50, min(5000, int(dls / 50)))
+        heat = 50
 
     # spark：排名历史后 7 点归一化（排名越好→值越高）
     spark = [50] * 7
@@ -593,6 +632,15 @@ def build_entry(term, src_info, total, dims):
         tags.append({'text': f'GH {info.get("stars", 0)}★', 'type': 'hot'})
     if src == 'sitemap-watch':
         tags.append({'text': f'同行新页@{info.get("spotted_on", "")}', 'type': 'hot'})
+    if 'own_gsc' in src_info.get('sources', []):
+        tags.append({'text': '自家GSC', 'type': 'hot'})
+        _sigs = info.get('gsc_signals', [])
+        if 'near_strike' in _sigs:
+            tags.append({'text': f"临门一脚·排{info.get('gsc_position')}", 'type': 'hot'})
+        if 'rising' in _sigs:
+            tags.append({'text': '自家曝光上升', 'type': 'hot'})
+        if 'money_intent' in _sigs:
+            tags.append({'text': '付费意图', 'type': 'hot'})
     tags.append({'text': 'AI工具', 'type': 'cat'})
     if dims['vacuum'][1] == 'unknown':
         tags.append({'text': '真空待查', 'type': 'warn'})
@@ -629,6 +677,28 @@ def build_entry(term, src_info, total, dims):
     if info.get('parent'):
         entry['long_tail_of'] = info['parent']
     return entry
+
+
+# ---------------- Source 10: 自家站 GSC（最硬信号源，只读，失败不致命） ----------------
+
+def fetch_own_gsc():
+    """拉取自家两站 GSC 查询词信号。返回 [(term, info)]，失败返回 None。"""
+    try:
+        sys.path.insert(0, os.path.join(REPO_DIR, 'scripts'))
+        # 沙箱 python3 禁了 user site（ENABLE_USER_SITE=False），
+        # cryptography 装在 ~/.local/lib/... 里，import 前手动补上，
+        # 与 cron 文档的 PYTHONPATH 写法等价。
+        import site as _site
+        _user_site = _site.getusersitepackages()
+        if _user_site and os.path.isdir(_user_site) and _user_site not in sys.path:
+            sys.path.insert(0, _user_site)
+        import gsc_signals
+        sigs = gsc_signals.fetch_signals()
+        log(f"own_gsc: {len(sigs)} signal queries")
+        return [(s['term'], s) for s in sigs]
+    except Exception as e:
+        log(f"own_gsc failed: {e} (non-fatal)")
+        return None
 
 
 # ---------------- Main ----------------
@@ -741,6 +811,47 @@ def main():
         log(f"sitemap-watch failed: {e} (non-fatal)")
     time.sleep(1)
 
+    # Source 10: 自家站 GSC 查询词（只读；失败不致命）
+    gsc = fetch_own_gsc()
+    ok_sources['own_gsc'] = gsc is not None
+    gsc_terms = []
+    if gsc:
+        for term, info in gsc:
+            if not term or len(term) < 3 or len(term) > 60:
+                continue
+            if any(h in term for h in ADULT_HINTS):
+                continue
+            # 自家站已有排名的词：不走外部真空淘汰（那是外部视角）
+            candidates.setdefault(term, {'sources': [], 'primary': 'own_gsc', 'data': {}})
+            if 'own_gsc' not in candidates[term]['sources']:
+                candidates[term]['sources'].append('own_gsc')
+            # GSC 实测字段合并（不覆盖外部来源的排名历史等字段）
+            d = candidates[term]['data']
+            for k in ('gsc_impressions', 'gsc_prev_impressions', 'gsc_clicks',
+                      'gsc_position', 'gsc_signals', 'gsc_site', 'gsc_money'):
+                d[k] = info[k]
+            gsc_terms.append((term, info))
+        log(f"own_gsc: {len(gsc_terms)} merged into candidates")
+
+    # Source 11/12: 新站榜（Stringers + SiteData）— 独立 channel，失败不致命
+    new_sites_fetched = {}
+    apply_stringers = apply_sitedata = None
+    try:
+        sys.path.insert(0, os.path.join(REPO_DIR, 'scripts'))
+        from update_stringers import fetch_stringers, apply_to_data as apply_stringers
+        from update_sitedata import fetch_sitedata, apply_to_data as apply_sitedata
+        str_items, str_meta = fetch_stringers()
+        ok_sources['stringers'] = str_items is not None
+        new_sites_fetched['stringers'] = (str_items, str_meta)
+        sd_items, sd_meta = fetch_sitedata()
+        ok_sources['sitedata'] = sd_items is not None
+        new_sites_fetched['sitedata'] = (sd_items, sd_meta)
+    except Exception as e:
+        ok_sources['stringers'] = False
+        ok_sources['sitedata'] = False
+        log(f"new_sites fetch failed: {e} (non-fatal)")
+    time.sleep(1)
+
     if not any(ok_sources.values()):
         log("ALL sources failed — keeping existing data unchanged")
         return 1
@@ -795,9 +906,47 @@ def main():
             log(f"NEW long-tail: {term} score={total} parent={src_info['data'].get('parent')}")
     added += ac_added
 
+    # Source 10 专属通道：自家 GSC 高价值信号不占外部 top-5 名额，最多收 3 个
+    # 只收临门一脚（排 11–30）或付费意图的词——这是离订单最近的信号
+    gsc_added = 0
+    if gsc_terms:
+        def _gsc_rank(item):
+            _t, _info = item
+            _s = _info.get('gsc_signals', [])
+            _pri = 0 if 'money_intent' in _s else 1 if 'near_strike' in _s else 2
+            return (_pri, -(_info.get('gsc_impressions', 0) or 0))
+        for term, info in sorted(gsc_terms, key=_gsc_rank):
+            if gsc_added >= 3:
+                break
+            if term.lower() in existing:
+                continue
+            _sigs = info.get('gsc_signals', [])
+            if 'near_strike' not in _sigs and 'money_intent' not in _sigs:
+                continue
+            src_info = {'sources': ['own_gsc'], 'primary': 'own_gsc', 'data': dict(info)}
+            total, dims = score_keyword(term, src_info)
+            entry = build_entry(term, src_info, total, dims)
+            kws.append(entry)
+            existing.add(term.lower())
+            gsc_added += 1
+            log(f"NEW own_gsc: {term} score={total} "
+                f"imp={info.get('gsc_impressions')} pos={info.get('gsc_position')} "
+                f"signals={','.join(_sigs)}")
+    added += gsc_added
+
+    # 新站榜 channel：把当日快照并入 channels.new_sites（替换各源旧条目）
+    for src_name, apply_fn in (('stringers', apply_stringers),
+                               ('sitedata', apply_sitedata)):
+        got = new_sites_fetched.get(src_name)
+        if apply_fn is not None and got and got[0]:
+            n = apply_fn(data, got[0], got[1])
+            log(f"new_sites: {src_name} +{n} items")
+
     # 现有词：保留分数（无新实测数据不做调整），只刷新时间
     data['updated_at'] = datetime.now(BJ).isoformat()
     meta = data.setdefault('meta', {})
+    meta['last_stringers_ok'] = ok_sources.get('stringers')
+    meta['last_sitedata_ok'] = ok_sources.get('sitedata')
     meta['last_rainbowsea_ok'] = ok_sources['rainbowsea']
     meta['last_huggingface_ok'] = ok_sources['huggingface']
     meta['last_trends_monitor_ok'] = ok_sources['trends_monitor']
@@ -806,6 +955,7 @@ def main():
     meta['last_github_trending_ok'] = ok_sources.get('github_trending')
     meta['last_autocomplete_ok'] = ok_sources.get('autocomplete')
     meta['last_sitemap_watch_ok'] = ok_sources.get('sitemap_watch')
+    meta['last_own_gsc_ok'] = ok_sources.get('own_gsc')
     meta['pytrends_available'] = False
     meta['reddit_available'] = False
     meta['new_added'] = added
