@@ -169,6 +169,18 @@
       "draft": null
     },
     {
+      "id": "watch-zhuci-20261212",
+      "type": "watch",
+      "term": "zhuci",
+      "term_cn": "Zhuci",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'zhuci' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-12T08:55:22.484663+08:00",
+      "updated_at": "2026-12-12T08:55:22.484663+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -1741,6 +1753,18 @@
       "draft": null
     },
     {
+      "id": "watch-smartluvon-20261212",
+      "type": "watch",
+      "term": "smartluvon",
+      "term_cn": "Smartluvon",
+      "priority": 51,
+      "status": "pending",
+      "action": "跟踪 'smartluvon' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-12T08:55:22.484663+08:00",
+      "updated_at": "2026-12-12T08:55:22.484663+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-machinegeist-20261020",
       "type": "watch",
       "term": "machinegeist",
@@ -2686,6 +2710,18 @@
       "action": "跟踪 'open-higgsfield' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-08T08:55:21.962201+08:00",
       "updated_at": "2026-12-08T08:55:21.962201+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-vipeak-ai-intro-20261212",
+      "type": "watch",
+      "term": "vipeak-ai-intro",
+      "term_cn": "Vipeak Ai Intro",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'vipeak-ai-intro' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-12T08:55:22.484663+08:00",
+      "updated_at": "2026-12-12T08:55:22.484663+08:00",
       "draft": null
     },
     {
@@ -4794,5 +4830,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-11T08:55:21.484243+08:00"
+  "updated_at": "2026-12-12T08:55:22.484663+08:00"
 }
