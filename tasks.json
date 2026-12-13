@@ -4165,6 +4165,30 @@
       "draft": null
     },
     {
+      "id": "watch-intake.dental-20261213",
+      "type": "watch",
+      "term": "intake.dental",
+      "term_cn": "Intake.dental",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'intake.dental' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-13T08:55:20.472470+08:00",
+      "updated_at": "2026-12-13T08:55:20.472470+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-micelioinc-20261213",
+      "type": "watch",
+      "term": "micelioinc",
+      "term_cn": "Micelioinc",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'micelioinc' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-13T08:55:20.472470+08:00",
+      "updated_at": "2026-12-13T08:55:20.472470+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -4830,5 +4854,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-12T08:55:22.484663+08:00"
+  "updated_at": "2026-12-13T08:55:20.472470+08:00"
 }
