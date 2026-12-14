@@ -1537,6 +1537,42 @@
       "draft": null
     },
     {
+      "id": "watch-ashna-wagle-20261214",
+      "type": "watch",
+      "term": "ashna-wagle",
+      "term_cn": "Ashna Wagle",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashna-wagle' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ashna-murali-20261214",
+      "type": "watch",
+      "term": "ashna-murali",
+      "term_cn": "Ashna Murali",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashna-murali' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ashna-name-meaning-20261214",
+      "type": "watch",
+      "term": "ashna-name-meaning",
+      "term_cn": "Ashna Name Meaning",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashna-name-meaning' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-muselab-20261020",
       "type": "watch",
       "term": "muselab",
@@ -1765,6 +1801,18 @@
       "draft": null
     },
     {
+      "id": "watch-capybaba-20261214",
+      "type": "watch",
+      "term": "capybaba",
+      "term_cn": "Capybaba",
+      "priority": 51,
+      "status": "pending",
+      "action": "跟踪 'capybaba' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-machinegeist-20261020",
       "type": "watch",
       "term": "machinegeist",
@@ -1858,6 +1906,18 @@
       "action": "跟踪 'arcaneflow' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-11-18T08:55:20.454865+08:00",
       "updated_at": "2026-11-18T08:55:20.454865+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-heystack-20261214",
+      "type": "watch",
+      "term": "heystack",
+      "term_cn": "Heystack",
+      "priority": 48,
+      "status": "pending",
+      "action": "跟踪 'heystack' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
       "draft": null
     },
     {
@@ -2725,6 +2785,18 @@
       "draft": null
     },
     {
+      "id": "watch-nakedly-20261214",
+      "type": "watch",
+      "term": "nakedly",
+      "term_cn": "Nakedly",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'nakedly' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-hellosays-20261020",
       "type": "watch",
       "term": "hellosays",
@@ -3334,6 +3406,18 @@
       "action": "跟踪 'tarifflow.eu' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-10T08:55:25.031451+08:00",
       "updated_at": "2026-12-10T08:55:25.031451+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-dobriy-20261214",
+      "type": "watch",
+      "term": "dobriy",
+      "term_cn": "Dobriy",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'dobriy' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
       "draft": null
     },
     {
@@ -4189,6 +4273,18 @@
       "draft": null
     },
     {
+      "id": "watch-apps-downloader-20261214",
+      "type": "watch",
+      "term": "apps-downloader",
+      "term_cn": "Apps Downloader",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'apps-downloader' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-14T08:55:19.804090+08:00",
+      "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -4854,5 +4950,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-13T08:55:20.472470+08:00"
+  "updated_at": "2026-12-14T08:55:19.804090+08:00"
 }
