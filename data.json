@@ -45142,6 +45142,690 @@
             }
           },
           "discovered": "2026-12-14"
+        },
+        {
+          "term": "mindblown",
+          "term_cn": "Mindblown",
+          "heat": 456,
+          "heat_delta": "new",
+          "spark": [
+            5,
+            27,
+            44,
+            59,
+            72,
+            83,
+            95
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "小涨",
+          "vacuum": 0,
+          "score": 55,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "rainbowsea"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 18,
+              "status": "measured",
+              "note": "排名 567937→328896，上涨"
+            },
+            "demand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "1 个来源提及，增长 3.0x"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "doc2doodle",
+          "term_cn": "Doc2doodle",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 44,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "PH 新品",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "producthunt"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "PH 近 7 天发布（2026-12-12），新品热度"
+            },
+            "demand": {
+              "score": 4,
+              "status": "heuristic",
+              "note": "1 个来源提及"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "voyager",
+          "term_cn": "Voyager",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 44,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "PH 新品",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "producthunt"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "PH 近 7 天发布（2026-12-11），新品热度"
+            },
+            "demand": {
+              "score": 4,
+              "status": "heuristic",
+              "note": "1 个来源提及"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "pixverse-v7",
+          "term_cn": "Pixverse V7",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 44,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "PH 新品",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "producthunt"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "PH 近 7 天发布（2026-12-13），新品热度"
+            },
+            "demand": {
+              "score": 4,
+              "status": "heuristic",
+              "note": "1 个来源提及"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "hermesagent",
+          "term_cn": "Hermesagent",
+          "heat": 527,
+          "heat_delta": "new",
+          "spark": [
+            5,
+            5,
+            5,
+            48,
+            75,
+            87,
+            95
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "上涨",
+          "vacuum": 0,
+          "score": 42,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "rainbowsea"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 24,
+              "status": "measured",
+              "note": "排名 1000001→284340，强势上涨"
+            },
+            "demand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "1 个来源提及，增长 3.5x"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 0,
+              "status": "unknown",
+              "note": "类型不明"
+            },
+            "monetize": {
+              "score": 0,
+              "status": "unknown",
+              "note": "变现路径不明"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "free-ai-image-creators",
+          "term_cn": "Free Ai Image Creators",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 39,
+          "score_label": "暂缓",
+          "tags": [
+            {
+              "text": "自家GSC",
+              "type": "hot"
+            },
+            {
+              "text": "付费意图",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "待核查"
+          },
+          "sources": [
+            "own_gsc"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 6,
+              "status": "measured",
+              "note": "自家站有曝光的真实查询词（GSC 实测）"
+            },
+            "demand": {
+              "score": 5,
+              "status": "measured",
+              "note": "自家站近 7 天曝光 1 次（GSC 实测）"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "free-ai-image-generator-list",
+          "term_cn": "Free Ai Image Generator List",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 39,
+          "score_label": "暂缓",
+          "tags": [
+            {
+              "text": "自家GSC",
+              "type": "hot"
+            },
+            {
+              "text": "付费意图",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "待核查"
+          },
+          "sources": [
+            "own_gsc"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 6,
+              "status": "measured",
+              "note": "自家站有曝光的真实查询词（GSC 实测）"
+            },
+            "demand": {
+              "score": 5,
+              "status": "measured",
+              "note": "自家站近 7 天曝光 1 次（GSC 实测）"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
+        },
+        {
+          "term": "free-image-generator",
+          "term_cn": "Free Image Generator",
+          "heat": 50,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "未知",
+          "vacuum": 0,
+          "score": 39,
+          "score_label": "暂缓",
+          "tags": [
+            {
+              "text": "自家GSC",
+              "type": "hot"
+            },
+            {
+              "text": "付费意图",
+              "type": "hot"
+            },
+            {
+              "text": "AI工具",
+              "type": "cat"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "自动采集，SERP 未人工核查",
+            "level": "待核查"
+          },
+          "sources": [
+            "own_gsc"
+          ],
+          "score_detail": {
+            "trend": {
+              "score": 6,
+              "status": "measured",
+              "note": "自家站有曝光的真实查询词（GSC 实测）"
+            },
+            "demand": {
+              "score": 5,
+              "status": "measured",
+              "note": "自家站近 7 天曝光 1 次（GSC 实测）"
+            },
+            "vacuum": {
+              "score": 0,
+              "status": "unknown",
+              "note": "未做 SERP 核查"
+            },
+            "buildable": {
+              "score": 12,
+              "status": "heuristic",
+              "note": "工具/生成类，可做页面或小工具"
+            },
+            "monetize": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "工具类有明确付费意愿"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "未命中已知品牌词"
+            }
+          },
+          "discovered": "2026-12-15"
         }
       ],
       "label": "AI工具词"
@@ -51391,6 +52075,105 @@
             "anchor": "minecraft",
             "ratio": 0.433,
             "candidate_breadth": 26,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
+          "term": "minato",
+          "term_cn": "Minato",
+          "heat": 650,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "即将发布",
+          "vacuum": 0,
+          "score": 71,
+          "score_label": "有机会",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "即将发布",
+              "type": "hot"
+            },
+            {
+              "text": "攻略需求 3/4",
+              "type": "hot"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Steam 新游自动采集，SERP 未人工核查",
+            "level": "有机会"
+          },
+          "sources": [
+            "steam",
+            "popularcomingsoon"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 22,
+              "status": "measured",
+              "note": "即将发布，铺词黄金期"
+            },
+            "demand": {
+              "score": 18,
+              "status": "measured",
+              "note": "3/4 攻略类联想命中：minato wikipedia, minato wiki naruto｜相对量级 ×0.72（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 0,
+              "status": "unknown",
+              "note": "SERP 未核查（OpenSERP 接入后实测）"
+            },
+            "depth": {
+              "score": 13,
+              "status": "heuristic",
+              "note": "类型 strategy，wiki 素材多"
+            },
+            "tool": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "适合做 wiki/数据库站"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "steam_appid": "3165740",
+          "release_date": "Dec 14, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.717,
+            "candidate_breadth": 43,
             "anchor_breadth": 60,
             "method": "autocomplete breadth proxy (not Google Trends)"
           }
@@ -59758,6 +60541,105 @@
             "anchor": "minecraft",
             "ratio": 0.917,
             "candidate_breadth": 55,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
+          "term": "slimetopia",
+          "term_cn": "Slimetopia",
+          "heat": 800,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "即将发布",
+          "vacuum": 0,
+          "score": 61,
+          "score_label": "有机会",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "即将发布",
+              "type": "hot"
+            },
+            {
+              "text": "攻略需求 4/4",
+              "type": "hot"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Steam 新游自动采集，SERP 未人工核查",
+            "level": "有机会"
+          },
+          "sources": [
+            "steam",
+            "popularcomingsoon"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 22,
+              "status": "measured",
+              "note": "即将发布，铺词黄金期"
+            },
+            "demand": {
+              "score": 18,
+              "status": "measured",
+              "note": "4/4 攻略类联想命中：slimetopia game, slimetopia website｜相对量级 ×0.48（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 0,
+              "status": "unknown",
+              "note": "SERP 未核查（OpenSERP 接入后实测）"
+            },
+            "depth": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "类型 casual，中等深度"
+            },
+            "tool": {
+              "score": 5,
+              "status": "heuristic",
+              "note": "可做攻略内容页"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "steam_appid": "5497770",
+          "release_date": "Dec 14, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.483,
+            "candidate_breadth": 29,
             "anchor_breadth": 60,
             "method": "autocomplete breadth proxy (not Google Trends)"
           }
@@ -74186,6 +75068,299 @@
           }
         },
         {
+          "term": "mothership-the-last-stand",
+          "term_cn": "Mothership The Last Stand",
+          "heat": 200,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "即将发布",
+          "vacuum": 0,
+          "score": 57,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "即将发布",
+              "type": "hot"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            },
+            {
+              "text": "绝对量偏小",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Steam 新游自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "steam",
+            "popularcomingsoon"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 22,
+              "status": "measured",
+              "note": "即将发布，铺词黄金期"
+            },
+            "demand": {
+              "score": 4,
+              "status": "measured",
+              "note": "暂无攻略类联想，玩家还没开始搜｜相对量级 ×0.00（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 0,
+              "status": "unknown",
+              "note": "SERP 未核查（OpenSERP 接入后实测）"
+            },
+            "depth": {
+              "score": 13,
+              "status": "heuristic",
+              "note": "类型 strategy，wiki 素材多"
+            },
+            "tool": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "适合做 wiki/数据库站"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "steam_appid": "5375740",
+          "release_date": "Dec 14, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.0,
+            "candidate_breadth": 0,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
+          "term": "gone-digging",
+          "term_cn": "Gone Digging",
+          "heat": 200,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "即将发布",
+          "vacuum": 0,
+          "score": 57,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "即将发布",
+              "type": "hot"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Steam 新游自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "steam",
+            "popularcomingsoon"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 22,
+              "status": "measured",
+              "note": "即将发布，铺词黄金期"
+            },
+            "demand": {
+              "score": 4,
+              "status": "measured",
+              "note": "暂无攻略类联想，玩家还没开始搜｜相对量级 ×0.15（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 0,
+              "status": "unknown",
+              "note": "SERP 未核查（OpenSERP 接入后实测）"
+            },
+            "depth": {
+              "score": 13,
+              "status": "heuristic",
+              "note": "类型 simulation，wiki 素材多"
+            },
+            "tool": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "适合做 wiki/数据库站"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "steam_appid": "4247230",
+          "release_date": "Dec 14, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.15,
+            "candidate_breadth": 9,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
+          "term": "salt-and-soil-a-frontier-family-sim",
+          "term_cn": "Salt And Soil A Frontier Family Sim",
+          "heat": 200,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "即将发布",
+          "vacuum": 0,
+          "score": 57,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "即将发布",
+              "type": "hot"
+            },
+            {
+              "text": "真空待查",
+              "type": "warn"
+            },
+            {
+              "text": "绝对量偏小",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Steam 新游自动采集，SERP 未人工核查",
+            "level": "观望"
+          },
+          "sources": [
+            "steam",
+            "popularcomingsoon"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 22,
+              "status": "measured",
+              "note": "即将发布，铺词黄金期"
+            },
+            "demand": {
+              "score": 4,
+              "status": "measured",
+              "note": "暂无攻略类联想，玩家还没开始搜｜相对量级 ×0.02（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 0,
+              "status": "unknown",
+              "note": "SERP 未核查（OpenSERP 接入后实测）"
+            },
+            "depth": {
+              "score": 13,
+              "status": "heuristic",
+              "note": "类型 rpg/simulation/strategy，wiki 素材多"
+            },
+            "tool": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "适合做 wiki/数据库站"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "steam_appid": "4551060",
+          "release_date": "Dec 14, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.017,
+            "candidate_breadth": 1,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
           "term": "tap-simulator-reborn",
           "term_cn": "Tap Simulator REBORN",
           "heat": 728,
@@ -79381,6 +80556,108 @@
           }
         },
         {
+          "term": "horror-one-block-guns",
+          "term_cn": "Horror One Block GUNS",
+          "heat": 581,
+          "heat_delta": "new",
+          "spark": [
+            50,
+            50,
+            50,
+            50,
+            50,
+            50,
+            50
+          ],
+          "spark_count": 7,
+          "spark_unit": "天",
+          "trends": "Roblox 新游",
+          "vacuum": 0,
+          "score": 54,
+          "score_label": "观望",
+          "tags": [
+            {
+              "text": "游戏",
+              "type": "cat"
+            },
+            {
+              "text": "Roblox",
+              "type": "cat"
+            },
+            {
+              "text": "创建 13 天",
+              "type": "hot"
+            },
+            {
+              "text": "绝对量偏小",
+              "type": "warn"
+            }
+          ],
+          "competition": {
+            "bars": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "details": "Roblox 新游：在玩 28,107，总访问 11,509,973；独立站 未发现；Fandom 数据库 未核",
+            "level": "观望"
+          },
+          "sources": [
+            "roblox-explore",
+            "roblox-games-api",
+            "fandom-check",
+            "bing-check"
+          ],
+          "score_detail": {
+            "momentum": {
+              "score": 20,
+              "status": "measured",
+              "note": "实时在玩 28,107，创建 13 天（铺词黄金期）"
+            },
+            "demand": {
+              "score": 4,
+              "status": "measured",
+              "note": "暂无攻略类联想，玩家还没开始搜｜相对量级 ×0.00（锚 minecraft，联想词估算）"
+            },
+            "serp": {
+              "score": 8,
+              "status": "heuristic",
+              "note": "真空部分未核（Bing/Fandom 其一无响应）"
+            },
+            "depth": {
+              "score": 7,
+              "status": "heuristic",
+              "note": "类型 All，中等深度"
+            },
+            "tool": {
+              "score": 6,
+              "status": "heuristic",
+              "note": "可做攻略内容页"
+            },
+            "brand": {
+              "score": 9,
+              "status": "heuristic",
+              "note": "新 IP，品牌干净"
+            }
+          },
+          "discovered": "2026-12-14",
+          "roblox_universe_id": "10780095983",
+          "playing_now": 28107,
+          "release_date": "Dec 01, 2026",
+          "rel_volume": {
+            "anchor": "minecraft",
+            "ratio": 0.0,
+            "candidate_breadth": 0,
+            "anchor_breadth": 60,
+            "method": "autocomplete breadth proxy (not Google Trends)"
+          }
+        },
+        {
           "term": "echoes-of-central-park-dlc-tom-clancys-the-division-2",
           "term_cn": "Echoes Of Central Park Dlc Tom Clancys The Division 2",
           "heat": 200,
@@ -82948,13 +84225,13 @@
     "new_sites": {
       "label": "新站榜",
       "status": "live",
-      "updated_at": "2026-12-14T08:39:38.562198+08:00",
+      "updated_at": "2026-12-15T08:40:00.769615+08:00",
       "sources": {
         "stringers": {
-          "date": "2026-12-13",
+          "date": "2026-12-14",
           "ok": true,
           "url": "https://stringers.io/",
-          "early_bird_total": 692
+          "early_bird_total": 678
         },
         "sitedata": {
           "month": "2026-11",
@@ -82967,173 +84244,173 @@
         {
           "source": "stringers",
           "kind": "track",
-          "date": "2026-12-13",
-          "term": "wave-play-com-xm-comiczoom",
-          "term_cn": "漫画阅读",
-          "title": "AI 绘制短篇条漫付费阅读",
-          "desc": "不是传统靠签作者、买版权的条漫软件，而是用 AI 批量生成短篇条漫，读者看下一章需要花金币或开会员解锁。",
-          "url": "https://stringers.io/appdb/#wave/play_com.xm.comiczoom",
-          "revenue_monthly": "$24.8K/月",
-          "leader": "ComicZoom",
-          "makers": 9,
-          "earning": 8,
-          "top_apps": [
-            {
-              "name": "ReadShort",
-              "revenue": "$54.1K/月",
-              "url": "https://stringers.io/appdb/#app/ios_6786505613"
-            },
-            {
-              "name": "Shortoo",
-              "revenue": "$44.2K/月",
-              "url": "https://stringers.io/appdb/#app/play_com.newreading.shortoo"
-            },
-            {
-              "name": "Permen Comic",
-              "revenue": "$39.0K/月",
-              "url": "https://stringers.io/appdb/#app/play_com.overseapc.incomic"
-            }
-          ],
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "track",
-          "date": "2026-12-13",
-          "term": "track-1",
-          "term_cn": "按预算和超市价格排一周晚饭",
-          "title": "按预算和超市价格排一周晚饭",
-          "desc": "问卷里问厨房电器、先算「每年省多少钱」再上付费墙，每顿菜标估价",
-          "url": "https://stringers.io/appdb/#waves",
-          "revenue_monthly": "$345K/月",
-          "leader": "",
-          "makers": 119,
-          "earning": 25,
-          "top_apps": [
-            {
-              "name": "NeatEat"
-            },
-            {
-              "name": "Whipp"
-            }
-          ],
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "track",
-          "date": "2026-12-13",
-          "term": "track-2",
-          "term_cn": "手机投影映射装饰墙面和实物",
-          "title": "手机投影映射装饰墙面和实物",
-          "desc": "内置 190+ 生成式和节日主题素材，能跟 BPM、麦克风、MIDI 联动，面向普通家庭做节日装饰",
-          "url": "https://stringers.io/appdb/#waves",
-          "revenue_monthly": "$60.8K/月",
+          "date": "2026-12-14",
+          "term": "main-track",
+          "term_cn": "## [手机投影映射装饰墙面和实物](https://stringers.io/appdb/#wave/play_com.audityapps.lazylighting)",
+          "title": "",
+          "desc": "",
+          "url": "https://stringers.io/appdb/",
+          "revenue_monthly": "",
           "leader": "",
           "makers": 21,
           "earning": 3,
           "top_apps": [
             {
-              "name": "Pro Mapper Pr…"
+              "name": "Lazy Lighting",
+              "revenue": "$39.5K/月",
+              "url": "https://stringers.io/appdb/#app/play_com.audityapps.lazylighting"
             },
             {
-              "name": "HappyMapper"
+              "name": "Pro Mapper Pr…",
+              "revenue": "$1.3K/月",
+              "url": "https://stringers.io/appdb/#app/ios_6756812601"
+            },
+            {
+              "name": "WallSpell",
+              "revenue": "$1.2K/月",
+              "url": "https://stringers.io/appdb/#app/ios_6837695028"
             }
           ],
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         },
         {
           "source": "stringers",
           "kind": "track",
-          "date": "2026-12-13",
-          "term": "track-3",
-          "term_cn": "按热门题材一键生成无脸短视频",
-          "title": "按热门题材一键生成无脸短视频",
-          "desc": "用正火题材菜单（水果剧、AI 宝宝、宠物脱口秀、brainrot）代替提示词，营销主打“做账号赚钱”",
+          "date": "2026-12-14",
+          "term": "track-1",
+          "term_cn": "AI 生成可选剧情的互动言情短剧",
+          "title": "AI 生成可选剧情的互动言情短剧",
+          "desc": "每集停在关键处给选项或手写走向，AI 现生成后续画面；ReelShort 式言情题材；可把自己和朋友放进剧里",
           "url": "https://stringers.io/appdb/#waves",
-          "revenue_monthly": "$215K/月",
+          "revenue_monthly": "$45.0K/月",
           "leader": "",
-          "makers": 12,
-          "earning": 5,
+          "makers": 15,
+          "earning": 8,
           "top_apps": [
             {
-              "name": "Sceni"
+              "name": "FronTia"
             },
             {
-              "name": "Umidrama"
+              "name": "IF Drama Chat"
             }
           ],
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "track",
+          "date": "2026-12-14",
+          "term": "track-2",
+          "term_cn": "批量取消 TikTok 转发",
+          "title": "批量取消 TikTok 转发",
+          "desc": "删之前能按日期、按博主筛出要保留的转发，按每日额度限速删，收费按条数卖",
+          "url": "https://stringers.io/appdb/#waves",
+          "revenue_monthly": "$41.0K/月",
+          "leader": "",
+          "makers": 24,
+          "earning": 7,
+          "top_apps": [
+            {
+              "name": "Social Automa…"
+            },
+            {
+              "name": "RepostWipe"
+            }
+          ],
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "track",
+          "date": "2026-12-14",
+          "term": "track-3",
+          "term_cn": "集体诉讼和解金代领",
+          "title": "集体诉讼和解金代领",
+          "desc": "用问卷自动匹配可领的和解，App 内预填表单一键提交，再按 $11.99/月订阅收费",
+          "url": "https://stringers.io/appdb/#waves",
+          "revenue_monthly": "$998K/月",
+          "leader": "",
+          "makers": 24,
+          "earning": 17,
+          "top_apps": [
+            {
+              "name": "PayMe"
+            },
+            {
+              "name": "ClaimHunt"
+            }
+          ],
+          "discovered": "2026-12-15"
         },
         {
           "source": "stringers",
           "kind": "early_bird",
-          "date": "2026-12-13",
-          "term": "battle-royale-toolb",
-          "term_cn": "Battle Royale Toolb…",
-          "title": "Battle Royale Toolb…",
-          "desc": "探索大逃杀游戏内容与玩家信息",
+          "date": "2026-12-14",
+          "term": "super-c80",
+          "term_cn": "Super C80",
+          "title": "Super C80",
+          "desc": "合成器音乐工具",
           "url": "https://stringers.io/appdb/#early",
-          "revenue_monthly": "$15.0K/月",
+          "revenue_monthly": "$23.6K/月",
+          "days_since_launch": 11,
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "early_bird",
+          "date": "2026-12-14",
+          "term": "nimb",
+          "term_cn": "Nimb",
+          "title": "Nimb",
+          "desc": "分享连接，拓展社交圈",
+          "url": "https://stringers.io/appdb/#early",
+          "revenue_monthly": "$12.8K/月",
+          "days_since_launch": 111,
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "early_bird",
+          "date": "2026-12-14",
+          "term": "sophia",
+          "term_cn": "Sophia",
+          "title": "Sophia",
+          "desc": "把日常碎片时间变成每天几分钟的通识知识卡片与测验",
+          "url": "https://stringers.io/appdb/#early",
+          "revenue_monthly": "$12.4K/月",
+          "days_since_launch": 117,
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "early_bird",
+          "date": "2026-12-14",
+          "term": "detune",
+          "term_cn": "Detune",
+          "title": "Detune",
+          "desc": "在内置的波表合成器上动手调旋钮，一课一问地学音色设计",
+          "url": "https://stringers.io/appdb/#early",
+          "revenue_monthly": "$8.2K/月",
+          "days_since_launch": 95,
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "stringers",
+          "kind": "early_bird",
+          "date": "2026-12-14",
+          "term": "poly-alerts",
+          "term_cn": "Poly Alerts",
+          "title": "Poly Alerts",
+          "desc": "追踪赢家钱包，预测市场。",
+          "url": "https://stringers.io/appdb/#early",
+          "revenue_monthly": "$7.3K/月",
           "days_since_launch": 97,
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "early_bird",
-          "date": "2026-12-13",
-          "term": "m8-music-tracker",
-          "term_cn": "M8 Music Tracker",
-          "title": "M8 Music Tracker",
-          "desc": "音乐制作音序器",
-          "url": "https://stringers.io/appdb/#early",
-          "revenue_monthly": "$14.8K/月",
-          "days_since_launch": 96,
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "early_bird",
-          "date": "2026-12-13",
-          "term": "brio",
-          "term_cn": "Brio",
-          "title": "Brio",
-          "desc": "动漫视频聊天交友",
-          "url": "https://stringers.io/appdb/#early",
-          "revenue_monthly": "$9.7K/月",
-          "days_since_launch": 53,
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "early_bird",
-          "date": "2026-12-13",
-          "term": "atanal-m",
-          "term_cn": "Atanalım",
-          "title": "Atanalım",
-          "desc": "模拟公考岗位分配、查看竞争城市与志愿排序影响",
-          "url": "https://stringers.io/appdb/#early",
-          "revenue_monthly": "$8.6K/月",
-          "days_since_launch": 53,
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "stringers",
-          "kind": "early_bird",
-          "date": "2026-12-13",
-          "term": "mosso",
-          "term_cn": "Mosso",
-          "title": "Mosso",
-          "desc": "造型师穿搭助手",
-          "url": "https://stringers.io/appdb/#early",
-          "revenue_monthly": "$7.0K/月",
-          "days_since_launch": 97,
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         },
         {
           "source": "sitedata",
           "kind": "domain",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "month": "2026-11",
           "rank": 1,
           "term": "decomytree-link",
@@ -83152,14 +84429,38 @@
           "reg_date": "2026-10-18",
           "traffic_estimated": true,
           "flag": "",
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         },
         {
           "source": "sitedata",
           "kind": "domain",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "month": "2026-11",
           "rank": 2,
+          "term": "rikiyat-github-io",
+          "term_cn": "rikiyat.github.io",
+          "domain": "rikiyat.github.io",
+          "url": "https://rikiyat.github.io",
+          "title": "Rikiya Takehi",
+          "desc": "Rikiya Takehi",
+          "traffic_oct": "1.2M",
+          "traffic_sep": "41",
+          "traffic_growth": "+1.2M",
+          "growth_rate": "+2,967.6K%",
+          "domain_rating": 94,
+          "adsense_sites": "0",
+          "ads_sites": "0",
+          "reg_date": "2013-03-09",
+          "traffic_estimated": true,
+          "flag": "",
+          "discovered": "2026-12-15"
+        },
+        {
+          "source": "sitedata",
+          "kind": "domain",
+          "date": "2026-12-15",
+          "month": "2026-11",
+          "rank": 3,
           "term": "elf-watch",
           "term_cn": "elf.watch",
           "domain": "elf.watch",
@@ -83176,14 +84477,14 @@
           "reg_date": "2025-08-14",
           "traffic_estimated": true,
           "flag": "",
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         },
         {
           "source": "sitedata",
           "kind": "domain",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "month": "2026-11",
-          "rank": 3,
+          "rank": 4,
           "term": "afaucet-top",
           "term_cn": "afaucet.top",
           "domain": "afaucet.top",
@@ -83200,14 +84501,14 @@
           "reg_date": "2026-10-26",
           "traffic_estimated": true,
           "flag": "",
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         },
         {
           "source": "sitedata",
           "kind": "domain",
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "month": "2026-11",
-          "rank": 4,
+          "rank": 5,
           "term": "wfwf538-com",
           "term_cn": "wfwf538.com",
           "domain": "wfwf538.com",
@@ -83224,42 +84525,18 @@
           "reg_date": "2026-09-03",
           "traffic_estimated": true,
           "flag": "",
-          "discovered": "2026-12-14"
-        },
-        {
-          "source": "sitedata",
-          "kind": "domain",
-          "date": "2026-12-14",
-          "month": "2026-11",
-          "rank": 5,
-          "term": "geewee365-com",
-          "term_cn": "geewee365.com",
-          "domain": "geewee365.com",
-          "url": "https://geewee365.com",
-          "title": "Qiwei Community - Nanny-Level Ophthalmology Home",
-          "desc": "Qiwei Community - Nanny-Level Ophthalmology Home",
-          "traffic_oct": "1.3M",
-          "traffic_sep": "344",
-          "traffic_growth": "+1.3M",
-          "growth_rate": "+365.8K%",
-          "domain_rating": 0,
-          "adsense_sites": "0",
-          "ads_sites": "0",
-          "reg_date": "2022-08-02",
-          "traffic_estimated": true,
-          "flag": "",
-          "discovered": "2026-12-14"
+          "discovered": "2026-12-15"
         }
       ]
     }
   },
-  "updated_at": "2026-12-14T08:39:38.562208+08:00",
+  "updated_at": "2026-12-15T08:40:00.769627+08:00",
   "meta": {
     "last_rainbowsea_ok": true,
     "last_huggingface_ok": true,
     "last_trends_monitor_ok": true,
     "pytrends_available": false,
-    "new_added": 11,
+    "new_added": 8,
     "skipped_eliminated": 1,
     "last_producthunt_ok": true,
     "last_hackernews_ok": true,
