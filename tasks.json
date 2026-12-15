@@ -181,6 +181,18 @@
       "draft": null
     },
     {
+      "id": "watch-mindblown-20261215",
+      "type": "watch",
+      "term": "mindblown",
+      "term_cn": "Mindblown",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'mindblown' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-15T08:55:20.221365+08:00",
+      "updated_at": "2026-12-15T08:55:20.221365+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -2605,6 +2617,42 @@
       "draft": null
     },
     {
+      "id": "watch-doc2doodle-20261215",
+      "type": "watch",
+      "term": "doc2doodle",
+      "term_cn": "Doc2doodle",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'doc2doodle' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-15T08:55:20.221365+08:00",
+      "updated_at": "2026-12-15T08:55:20.221365+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-voyager-20261215",
+      "type": "watch",
+      "term": "voyager",
+      "term_cn": "Voyager",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'voyager' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-15T08:55:20.221365+08:00",
+      "updated_at": "2026-12-15T08:55:20.221365+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-pixverse-v7-20261215",
+      "type": "watch",
+      "term": "pixverse-v7",
+      "term_cn": "Pixverse V7",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'pixverse-v7' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-15T08:55:20.221365+08:00",
+      "updated_at": "2026-12-15T08:55:20.221365+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-palette-from-image-ai-20261020",
       "type": "watch",
       "term": "palette-from-image-ai",
@@ -3418,6 +3466,18 @@
       "action": "跟踪 'dobriy' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-14T08:55:19.804090+08:00",
       "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-hermesagent-20261215",
+      "type": "watch",
+      "term": "hermesagent",
+      "term_cn": "Hermesagent",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'hermesagent' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-15T08:55:20.221365+08:00",
+      "updated_at": "2026-12-15T08:55:20.221365+08:00",
       "draft": null
     },
     {
@@ -4950,5 +5010,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-14T08:55:19.804090+08:00"
+  "updated_at": "2026-12-15T08:55:20.221365+08:00"
 }
