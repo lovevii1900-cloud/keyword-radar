@@ -1585,6 +1585,54 @@
       "draft": null
     },
     {
+      "id": "watch-krea-2-vs-anima-20261216",
+      "type": "watch",
+      "term": "krea-2-vs-anima",
+      "term_cn": "Krea 2 Vs Anima",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'krea-2-vs-anima' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ashna-yakoob-20261216",
+      "type": "watch",
+      "term": "ashna-yakoob",
+      "term_cn": "Ashna Yakoob",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashna-yakoob' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ashnan-arev-20261216",
+      "type": "watch",
+      "term": "ashnan-arev",
+      "term_cn": "Ashnan Arev",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashnan-arev' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ashna-nayyar-20261216",
+      "type": "watch",
+      "term": "ashna-nayyar",
+      "term_cn": "Ashna Nayyar",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'ashna-nayyar' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-muselab-20261020",
       "type": "watch",
       "term": "muselab",
@@ -2653,6 +2701,30 @@
       "draft": null
     },
     {
+      "id": "watch-agent-max-by-animaker-20261216",
+      "type": "watch",
+      "term": "agent-max-by-animaker",
+      "term_cn": "Agent Max By Animaker",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'agent-max-by-animaker' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-yoob-20261216",
+      "type": "watch",
+      "term": "yoob",
+      "term_cn": "Yoob",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'yoob' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-palette-from-image-ai-20261020",
       "type": "watch",
       "term": "palette-from-image-ai",
@@ -2842,6 +2914,18 @@
       "action": "跟踪 'nakedly' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-14T08:55:19.804090+08:00",
       "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-awesome-muse-prompts-20261216",
+      "type": "watch",
+      "term": "awesome-muse-prompts",
+      "term_cn": "Awesome Muse Prompts",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'awesome-muse-prompts' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
       "draft": null
     },
     {
@@ -3478,6 +3562,30 @@
       "action": "跟踪 'hermesagent' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-15T08:55:20.221365+08:00",
       "updated_at": "2026-12-15T08:55:20.221365+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-revaastro-20261216",
+      "type": "watch",
+      "term": "revaastro",
+      "term_cn": "Revaastro",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'revaastro' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-mentatforge-20261216",
+      "type": "watch",
+      "term": "mentatforge",
+      "term_cn": "Mentatforge",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'mentatforge' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-16T08:55:31.429886+08:00",
+      "updated_at": "2026-12-16T08:55:31.429886+08:00",
       "draft": null
     },
     {
@@ -5010,5 +5118,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-15T08:55:20.221365+08:00"
+  "updated_at": "2026-12-16T08:55:31.429886+08:00"
 }
