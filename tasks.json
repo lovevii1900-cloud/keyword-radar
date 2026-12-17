@@ -1585,51 +1585,15 @@
       "draft": null
     },
     {
-      "id": "watch-krea-2-vs-anima-20261216",
+      "id": "watch-opengenhelp-charge-on-debit-card-20261217",
       "type": "watch",
-      "term": "krea-2-vs-anima",
-      "term_cn": "Krea 2 Vs Anima",
+      "term": "opengenhelp-charge-on-debit-card",
+      "term_cn": "Opengenhelp Charge On Debit Card",
       "priority": 52,
       "status": "pending",
-      "action": "跟踪 'krea-2-vs-anima' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
-      "created_at": "2026-12-16T08:55:31.429886+08:00",
-      "updated_at": "2026-12-16T08:55:31.429886+08:00",
-      "draft": null
-    },
-    {
-      "id": "watch-ashna-yakoob-20261216",
-      "type": "watch",
-      "term": "ashna-yakoob",
-      "term_cn": "Ashna Yakoob",
-      "priority": 52,
-      "status": "pending",
-      "action": "跟踪 'ashna-yakoob' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
-      "created_at": "2026-12-16T08:55:31.429886+08:00",
-      "updated_at": "2026-12-16T08:55:31.429886+08:00",
-      "draft": null
-    },
-    {
-      "id": "watch-ashnan-arev-20261216",
-      "type": "watch",
-      "term": "ashnan-arev",
-      "term_cn": "Ashnan Arev",
-      "priority": 52,
-      "status": "pending",
-      "action": "跟踪 'ashnan-arev' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
-      "created_at": "2026-12-16T08:55:31.429886+08:00",
-      "updated_at": "2026-12-16T08:55:31.429886+08:00",
-      "draft": null
-    },
-    {
-      "id": "watch-ashna-nayyar-20261216",
-      "type": "watch",
-      "term": "ashna-nayyar",
-      "term_cn": "Ashna Nayyar",
-      "priority": 52,
-      "status": "pending",
-      "action": "跟踪 'ashna-nayyar' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
-      "created_at": "2026-12-16T08:55:31.429886+08:00",
-      "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "action": "跟踪 'opengenhelp-charge-on-debit-card' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
       "draft": null
     },
     {
@@ -1870,6 +1834,18 @@
       "action": "跟踪 'capybaba' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-14T08:55:19.804090+08:00",
       "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-infinall-20261217",
+      "type": "watch",
+      "term": "infinall",
+      "term_cn": "Infinall",
+      "priority": 51,
+      "status": "pending",
+      "action": "跟踪 'infinall' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
       "draft": null
     },
     {
@@ -2722,6 +2698,18 @@
       "action": "跟踪 'yoob' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-16T08:55:31.429886+08:00",
       "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-jani-20261217",
+      "type": "watch",
+      "term": "jani",
+      "term_cn": "Jani",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'jani' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
       "draft": null
     },
     {
@@ -3589,6 +3577,30 @@
       "draft": null
     },
     {
+      "id": "watch-insitive.com.au-20261217",
+      "type": "watch",
+      "term": "insitive.com.au",
+      "term_cn": "Insitive.com.au",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'insitive.com.au' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-jumbleai.ru-20261217",
+      "type": "watch",
+      "term": "jumbleai.ru",
+      "term_cn": "Jumbleai.ru",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'jumbleai.ru' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-flux-3-image-20261018",
       "type": "watch",
       "term": "flux 3 image",
@@ -4453,6 +4465,18 @@
       "draft": null
     },
     {
+      "id": "watch-legislator.ch-20261217",
+      "type": "watch",
+      "term": "legislator.ch",
+      "term_cn": "Legislator.ch",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'legislator.ch' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-17T08:55:21.451420+08:00",
+      "updated_at": "2026-12-17T08:55:21.451420+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5118,5 +5142,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-16T08:55:31.429886+08:00"
+  "updated_at": "2026-12-17T08:55:21.451420+08:00"
 }
