@@ -1,6 +1,18 @@
 {
   "tasks": [
     {
+      "id": "new_page-swaplime-20261218",
+      "type": "new_page",
+      "term": "swaplime",
+      "term_cn": "Swaplime",
+      "priority": 61,
+      "status": "pending",
+      "action": "新建内容页 targeting 'swaplime'（标题含Swaplime）：用 HowTo/对比结构 + FAQ Schema，一天可出，上线后提交 GSC 收录",
+      "created_at": "2026-12-18T08:55:18.854685+08:00",
+      "updated_at": "2026-12-18T08:55:18.854685+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-gpt-image-2.5-20261018",
       "type": "watch",
       "term": "gpt image 2.5",
@@ -2713,6 +2725,18 @@
       "draft": null
     },
     {
+      "id": "watch-clueso-ai-20261218",
+      "type": "watch",
+      "term": "clueso-ai",
+      "term_cn": "Clueso Ai",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'clueso-ai' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-18T08:55:18.854685+08:00",
+      "updated_at": "2026-12-18T08:55:18.854685+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-palette-from-image-ai-20261020",
       "type": "watch",
       "term": "palette-from-image-ai",
@@ -4477,6 +4501,18 @@
       "draft": null
     },
     {
+      "id": "watch-minimax-h3-quantfunc-20261218",
+      "type": "watch",
+      "term": "minimax-h3-quantfunc",
+      "term_cn": "Minimax H3 Quantfunc",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'minimax-h3-quantfunc' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-18T08:55:18.854685+08:00",
+      "updated_at": "2026-12-18T08:55:18.854685+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5142,5 +5178,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-17T08:55:21.451420+08:00"
+  "updated_at": "2026-12-18T08:55:18.854685+08:00"
 }
