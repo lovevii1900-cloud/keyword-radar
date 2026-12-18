@@ -9,8 +9,8 @@
       "status": "pending",
       "action": "新建内容页 targeting 'swaplime'（标题含Swaplime）：用 HowTo/对比结构 + FAQ Schema，一天可出，上线后提交 GSC 收录",
       "created_at": "2026-12-18T08:55:18.854685+08:00",
-      "updated_at": "2026-12-18T08:55:18.854685+08:00",
-      "draft": null
+      "updated_at": "2026-12-18T10:36:49.013094+08:00",
+      "draft": "drafts/swaplime.html"
     },
     {
       "id": "watch-gpt-image-2.5-20261018",
