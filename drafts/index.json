@@ -11,6 +11,19 @@
       "file": "drafts/canva-craft.html",
       "reviewed_at": "2026-10-23T22:49:07+08:00",
       "published_url": "https://modelpixlab.com/canva-craft/"
+    },
+    {
+      "slug": "swaplime",
+      "term": "swaplime",
+      "term_cn": "Swaplime",
+      "task_id": "new_page-swaplime-20261218",
+      "priority": 61,
+      "created_at": "2026-12-18T10:36:49.013094+08:00",
+      "status": "rejected",
+      "file": "drafts/swaplime.html",
+      "reviewed_at": "2026-12-18T10:39:04.853091+08:00",
+      "published_url": null,
+      "reject_reason": "审稿不通过(b)：草稿把 Swaplime 误述为 AI 图像生成模型并与 GPT Image 2.5 对比；RainbowSea 原始记录显示 swaplime.com 标题为 IILOVE、简介为 AI 将单张照片转成短视频，精确搜索亦无 Swaplime 图像模型/价格/规格可核验，核心断言无法核验，不发布"
     }
   ]
 }
