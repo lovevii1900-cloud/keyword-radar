@@ -205,6 +205,18 @@
       "draft": null
     },
     {
+      "id": "watch-hoosha-20261219",
+      "type": "watch",
+      "term": "hoosha",
+      "term_cn": "Hoosha",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'hoosha' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-19T08:55:28.972056+08:00",
+      "updated_at": "2026-12-19T08:55:28.972056+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -2737,6 +2749,18 @@
       "draft": null
     },
     {
+      "id": "watch-wandeo-20261219",
+      "type": "watch",
+      "term": "wandeo",
+      "term_cn": "Wandeo",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'wandeo' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-19T08:55:28.972056+08:00",
+      "updated_at": "2026-12-19T08:55:28.972056+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-palette-from-image-ai-20261020",
       "type": "watch",
       "term": "palette-from-image-ai",
@@ -2938,6 +2962,18 @@
       "action": "跟踪 'awesome-muse-prompts' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-16T08:55:31.429886+08:00",
       "updated_at": "2026-12-16T08:55:31.429886+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-anime-ai-image-video-generator-20261219",
+      "type": "watch",
+      "term": "anime-ai-image-video-generator",
+      "term_cn": "Anime Ai Image Video Generator",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'anime-ai-image-video-generator' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-19T08:55:28.972056+08:00",
+      "updated_at": "2026-12-19T08:55:28.972056+08:00",
       "draft": null
     },
     {
@@ -4513,6 +4549,30 @@
       "draft": null
     },
     {
+      "id": "watch-agentxm-20261219",
+      "type": "watch",
+      "term": "agentxm",
+      "term_cn": "Agentxm",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'agentxm' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-19T08:55:28.972056+08:00",
+      "updated_at": "2026-12-19T08:55:28.972056+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-hdit-plus-512px-edit-moe-10e-20261219",
+      "type": "watch",
+      "term": "hdit-plus-512px-edit-moe-10e",
+      "term_cn": "Hdit Plus 512px Edit Moe 10e",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'hdit-plus-512px-edit-moe-10e' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-19T08:55:28.972056+08:00",
+      "updated_at": "2026-12-19T08:55:28.972056+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5178,5 +5238,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-18T08:55:18.854685+08:00"
+  "updated_at": "2026-12-19T08:55:28.972056+08:00"
 }
