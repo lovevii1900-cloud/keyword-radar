@@ -217,6 +217,18 @@
       "draft": null
     },
     {
+      "id": "watch-aimaget-20261220",
+      "type": "watch",
+      "term": "aimaget",
+      "term_cn": "Aimaget",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'aimaget' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-20T08:55:21.580404+08:00",
+      "updated_at": "2026-12-20T08:55:21.580404+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -1873,6 +1885,18 @@
       "draft": null
     },
     {
+      "id": "watch-openshorts-20261220",
+      "type": "watch",
+      "term": "openshorts",
+      "term_cn": "Openshorts",
+      "priority": 51,
+      "status": "pending",
+      "action": "跟踪 'openshorts' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-20T08:55:21.580404+08:00",
+      "updated_at": "2026-12-20T08:55:21.580404+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-machinegeist-20261020",
       "type": "watch",
       "term": "machinegeist",
@@ -1978,6 +2002,18 @@
       "action": "跟踪 'heystack' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-14T08:55:19.804090+08:00",
       "updated_at": "2026-12-14T08:55:19.804090+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-studyai.ru-20261220",
+      "type": "watch",
+      "term": "studyai.ru",
+      "term_cn": "Studyai.ru",
+      "priority": 48,
+      "status": "pending",
+      "action": "跟踪 'studyai.ru' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-20T08:55:21.580404+08:00",
+      "updated_at": "2026-12-20T08:55:21.580404+08:00",
       "draft": null
     },
     {
@@ -2974,6 +3010,18 @@
       "action": "跟踪 'anime-ai-image-video-generator' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-19T08:55:28.972056+08:00",
       "updated_at": "2026-12-19T08:55:28.972056+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ai-video-training-20261220",
+      "type": "watch",
+      "term": "ai-video-training",
+      "term_cn": "Ai Video Training",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'ai-video-training' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-20T08:55:21.580404+08:00",
+      "updated_at": "2026-12-20T08:55:21.580404+08:00",
       "draft": null
     },
     {
@@ -4573,6 +4621,18 @@
       "draft": null
     },
     {
+      "id": "watch-vlex.com.br-20261220",
+      "type": "watch",
+      "term": "vlex.com.br",
+      "term_cn": "Vlex.com.br",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'vlex.com.br' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-20T08:55:21.580404+08:00",
+      "updated_at": "2026-12-20T08:55:21.580404+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5238,5 +5298,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-19T08:55:28.972056+08:00"
+  "updated_at": "2026-12-20T08:55:21.580404+08:00"
 }
