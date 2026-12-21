@@ -229,6 +229,18 @@
       "draft": null
     },
     {
+      "id": "watch-whatmore-20261221",
+      "type": "watch",
+      "term": "whatmore",
+      "term_cn": "Whatmore",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'whatmore' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-21T08:55:20.078940+08:00",
+      "updated_at": "2026-12-21T08:55:20.078940+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -1633,6 +1645,18 @@
       "draft": null
     },
     {
+      "id": "watch-magnific-one-tutorial-20261221",
+      "type": "watch",
+      "term": "magnific-one-tutorial",
+      "term_cn": "Magnific One Tutorial",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'magnific-one-tutorial' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-21T08:55:20.078940+08:00",
+      "updated_at": "2026-12-21T08:55:20.078940+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-muselab-20261020",
       "type": "watch",
       "term": "muselab",
@@ -1894,6 +1918,18 @@
       "action": "跟踪 'openshorts' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-20T08:55:21.580404+08:00",
       "updated_at": "2026-12-20T08:55:21.580404+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-fotoro.ru-20261221",
+      "type": "watch",
+      "term": "fotoro.ru",
+      "term_cn": "Fotoro.ru",
+      "priority": 51,
+      "status": "pending",
+      "action": "跟踪 'fotoro.ru' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-21T08:55:20.078940+08:00",
+      "updated_at": "2026-12-21T08:55:20.078940+08:00",
       "draft": null
     },
     {
@@ -4633,6 +4669,18 @@
       "draft": null
     },
     {
+      "id": "watch-anima-gem-2-9b-20261221",
+      "type": "watch",
+      "term": "anima-gem-2-9b",
+      "term_cn": "Anima Gem 2 9b",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'anima-gem-2-9b' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-21T08:55:20.078940+08:00",
+      "updated_at": "2026-12-21T08:55:20.078940+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5298,5 +5346,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-20T08:55:21.580404+08:00"
+  "updated_at": "2026-12-21T08:55:20.078940+08:00"
 }
