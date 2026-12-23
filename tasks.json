@@ -1657,6 +1657,30 @@
       "draft": null
     },
     {
+      "id": "watch-http-swaplime-com-20261223",
+      "type": "watch",
+      "term": "http-swaplime-com",
+      "term_cn": "Http Swaplime Com",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'http-swaplime-com' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-gpt-image-2-5-flare-and-sunburst-20261223",
+      "type": "watch",
+      "term": "gpt-image-2-5-flare-and-sunburst",
+      "term_cn": "Gpt Image 2 5 Flare And Sunburst",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'gpt-image-2-5-flare-and-sunburst' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-muselab-20261020",
       "type": "watch",
       "term": "muselab",
@@ -3757,6 +3781,18 @@
       "draft": null
     },
     {
+      "id": "watch-rizbie-20261223",
+      "type": "watch",
+      "term": "rizbie",
+      "term_cn": "Rizbie",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'rizbie' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-flux-3-image-20261018",
       "type": "watch",
       "term": "flux 3 image",
@@ -4705,6 +4741,42 @@
       "draft": null
     },
     {
+      "id": "watch-freemodel-20261223",
+      "type": "watch",
+      "term": "freemodel",
+      "term_cn": "Freemodel",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'freemodel' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-syntes-20261223",
+      "type": "watch",
+      "term": "syntes",
+      "term_cn": "Syntes",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'syntes' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-auroral-nostalgia-20261223",
+      "type": "watch",
+      "term": "auroral-nostalgia",
+      "term_cn": "Auroral Nostalgia",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'auroral-nostalgia' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-23T08:55:17.160823+08:00",
+      "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5370,5 +5442,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-22T08:55:21.084808+08:00"
+  "updated_at": "2026-12-23T08:55:17.160823+08:00"
 }
