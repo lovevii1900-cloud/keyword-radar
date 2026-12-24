@@ -241,6 +241,18 @@
       "draft": null
     },
     {
+      "id": "watch-kixy-20261224",
+      "type": "watch",
+      "term": "kixy",
+      "term_cn": "Kixy",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'kixy' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-24T08:55:15.551030+08:00",
+      "updated_at": "2026-12-24T08:55:15.551030+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -4777,6 +4789,18 @@
       "draft": null
     },
     {
+      "id": "watch-ming-image-0-2-design-20261224",
+      "type": "watch",
+      "term": "ming-image-0-2-design",
+      "term_cn": "Ming Image 0 2 Design",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'ming-image-0-2-design' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-24T08:55:15.551030+08:00",
+      "updated_at": "2026-12-24T08:55:15.551030+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5442,5 +5466,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-23T08:55:17.160823+08:00"
+  "updated_at": "2026-12-24T08:55:15.551030+08:00"
 }
