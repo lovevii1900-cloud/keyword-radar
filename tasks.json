@@ -13,6 +13,18 @@
       "draft": "drafts/swaplime.html"
     },
     {
+      "id": "new_page-swapcocoa-20261225",
+      "type": "new_page",
+      "term": "swapcocoa",
+      "term_cn": "Swapcocoa",
+      "priority": 61,
+      "status": "pending",
+      "action": "新建内容页 targeting 'swapcocoa'（标题含Swapcocoa）：用 HowTo/对比结构 + FAQ Schema，一天可出，上线后提交 GSC 收录",
+      "created_at": "2026-12-25T08:55:11.128221+08:00",
+      "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-gpt-image-2.5-20261018",
       "type": "watch",
       "term": "gpt image 2.5",
@@ -2293,6 +2305,18 @@
       "draft": null
     },
     {
+      "id": "watch-sana-video-2-5-20261225",
+      "type": "watch",
+      "term": "sana-video-2-5",
+      "term_cn": "Sana Video 2 5",
+      "priority": 46,
+      "status": "pending",
+      "action": "跟踪 'sana-video-2-5' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-25T08:55:11.128221+08:00",
+      "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-nano-banana-2-20261018",
       "type": "watch",
       "term": "nano banana 2",
@@ -3109,6 +3133,18 @@
       "draft": null
     },
     {
+      "id": "watch-ai-image-video-generator-20261225",
+      "type": "watch",
+      "term": "ai-image-video-generator",
+      "term_cn": "Ai Image Video Generator",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'ai-image-video-generator' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-25T08:55:11.128221+08:00",
+      "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-hellosays-20261020",
       "type": "watch",
       "term": "hellosays",
@@ -3802,6 +3838,18 @@
       "action": "跟踪 'rizbie' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-23T08:55:17.160823+08:00",
       "updated_at": "2026-12-23T08:55:17.160823+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-how-to-use-ai-to-edit-photos-20261225",
+      "type": "watch",
+      "term": "how-to-use-ai-to-edit-photos",
+      "term_cn": "How To Use Ai To Edit Photos",
+      "priority": 41,
+      "status": "pending",
+      "action": "跟踪 'how-to-use-ai-to-edit-photos' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-25T08:55:11.128221+08:00",
+      "updated_at": "2026-12-25T08:55:11.128221+08:00",
       "draft": null
     },
     {
@@ -4801,6 +4849,18 @@
       "draft": null
     },
     {
+      "id": "watch-xtm-20261225",
+      "type": "watch",
+      "term": "xtm",
+      "term_cn": "Xtm",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'xtm' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-25T08:55:11.128221+08:00",
+      "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5466,5 +5526,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-24T08:55:15.551030+08:00"
+  "updated_at": "2026-12-25T08:55:11.128221+08:00"
 }
