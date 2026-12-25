@@ -24,6 +24,19 @@
       "reviewed_at": "2026-12-18T10:39:04.853091+08:00",
       "published_url": null,
       "reject_reason": "审稿不通过(b)：草稿把 Swaplime 误述为 AI 图像生成模型并与 GPT Image 2.5 对比；RainbowSea 原始记录显示 swaplime.com 标题为 IILOVE、简介为 AI 将单张照片转成短视频，精确搜索亦无 Swaplime 图像模型/价格/规格可核验，核心断言无法核验，不发布"
+    },
+    {
+      "slug": "swapcocoa",
+      "term": "swapcocoa",
+      "term_cn": "Swapcocoa",
+      "task_id": "new_page-swapcocoa-20261225",
+      "priority": 61,
+      "created_at": "2026-12-25T10:36:42.048269+08:00",
+      "status": "rejected",
+      "file": "drafts/swapcocoa.html",
+      "reviewed_at": "2026-12-25T10:37:12.838631+08:00",
+      "published_url": null,
+      "reject_reason": "审稿不通过(b)：草稿把 Swapcocoa 误述为 AI 图像生成模型并与 GPT Image 2.5 对比；核验显示 swapcocoa.com 页面标题为 IILOVE、描述为 AI 将单张照片转成视频（2026-12-12 注册，无价格/条款/运营方信息，另有成人内容提及），精确搜索亦无 Swapcocoa 图像模型/价格/规格可核验，核心断言无法核验，不发布"
     }
   ]
 }
