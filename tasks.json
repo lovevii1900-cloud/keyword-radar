@@ -2377,6 +2377,18 @@
       "draft": null
     },
     {
+      "id": "watch-video-companions-20261229",
+      "type": "watch",
+      "term": "video-companions",
+      "term_cn": "Video Companions",
+      "priority": 46,
+      "status": "pending",
+      "action": "跟踪 'video-companions' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-29T08:55:15.432947+08:00",
+      "updated_at": "2026-12-29T08:55:15.432947+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-nano-banana-2-20261018",
       "type": "watch",
       "term": "nano banana 2",
@@ -2965,6 +2977,30 @@
       "draft": null
     },
     {
+      "id": "watch-mozg.world-20261229",
+      "type": "watch",
+      "term": "mozg.world",
+      "term_cn": "Mozg.world",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'mozg.world' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-29T08:55:15.432947+08:00",
+      "updated_at": "2026-12-29T08:55:15.432947+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-visiongrep-20261229",
+      "type": "watch",
+      "term": "visiongrep",
+      "term_cn": "Visiongrep",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'visiongrep' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-29T08:55:15.432947+08:00",
+      "updated_at": "2026-12-29T08:55:15.432947+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-palette-from-image-ai-20261020",
       "type": "watch",
       "term": "palette-from-image-ai",
@@ -3202,6 +3238,18 @@
       "action": "跟踪 'ai-image-video-generator' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-25T08:55:11.128221+08:00",
       "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ainftgenerator-20261229",
+      "type": "watch",
+      "term": "ainftgenerator",
+      "term_cn": "Ainftgenerator",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'ainftgenerator' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-29T08:55:15.432947+08:00",
+      "updated_at": "2026-12-29T08:55:15.432947+08:00",
       "draft": null
     },
     {
@@ -3910,6 +3958,18 @@
       "action": "跟踪 'taskaid' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-28T08:55:16.559500+08:00",
       "updated_at": "2026-12-28T08:55:16.559500+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-beauty2ai-20261229",
+      "type": "watch",
+      "term": "beauty2ai",
+      "term_cn": "Beauty2ai",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'beauty2ai' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2026-12-29T08:55:15.432947+08:00",
+      "updated_at": "2026-12-29T08:55:15.432947+08:00",
       "draft": null
     },
     {
@@ -5658,5 +5718,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-28T08:55:16.559500+08:00"
+  "updated_at": "2026-12-29T08:55:15.432947+08:00"
 }
