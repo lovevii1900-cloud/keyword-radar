@@ -1753,6 +1753,18 @@
       "draft": null
     },
     {
+      "id": "watch-is-swaplime-free-20270101",
+      "type": "watch",
+      "term": "is-swaplime-free",
+      "term_cn": "Is Swaplime Free",
+      "priority": 52,
+      "status": "pending",
+      "action": "跟踪 'is-swaplime-free' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-muselab-20261020",
       "type": "watch",
       "term": "muselab",
@@ -2194,6 +2206,18 @@
       "action": "跟踪 'nightmare-mobile' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-27T08:55:16.959453+08:00",
       "updated_at": "2026-12-27T08:55:16.959453+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-wan-video-cost-comparison-20270101",
+      "type": "watch",
+      "term": "wan-video-cost-comparison",
+      "term_cn": "Wan Video Cost Comparison",
+      "priority": 47,
+      "status": "pending",
+      "action": "跟踪 'wan-video-cost-comparison' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
       "draft": null
     },
     {
@@ -3046,6 +3070,18 @@
       "action": "跟踪 'chatlee' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-31T08:55:16.437118+08:00",
       "updated_at": "2026-12-31T08:55:16.437118+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-unsloth-creative-studio-20270101",
+      "type": "watch",
+      "term": "unsloth-creative-studio",
+      "term_cn": "Unsloth Creative Studio",
+      "priority": 44,
+      "status": "pending",
+      "action": "跟踪 'unsloth-creative-studio' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
       "draft": null
     },
     {
@@ -4042,6 +4078,30 @@
       "action": "跟踪 'how-to-use-ai-to-edit-photos' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-25T08:55:11.128221+08:00",
       "updated_at": "2026-12-25T08:55:11.128221+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-psd-viewer-20270101",
+      "type": "watch",
+      "term": "psd-viewer",
+      "term_cn": "Psd Viewer",
+      "priority": 41,
+      "status": "pending",
+      "action": "跟踪 'psd-viewer' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-psd-file-viewer-online-20270101",
+      "type": "watch",
+      "term": "psd-file-viewer-online",
+      "term_cn": "Psd File Viewer Online",
+      "priority": 41,
+      "status": "pending",
+      "action": "跟踪 'psd-file-viewer-online' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
       "draft": null
     },
     {
@@ -5173,6 +5233,18 @@
       "draft": null
     },
     {
+      "id": "watch-digicore-ai-20270101",
+      "type": "watch",
+      "term": "digicore-ai",
+      "term_cn": "Digicore Ai",
+      "priority": 40,
+      "status": "pending",
+      "action": "跟踪 'digicore-ai' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-01T08:55:13.145413+08:00",
+      "updated_at": "2027-01-01T08:55:13.145413+08:00",
+      "draft": null
+    },
+    {
       "id": "new_page-canva-craft-20261023",
       "type": "new_page",
       "term": "canva craft",
@@ -5838,5 +5910,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2026-12-31T08:55:16.437118+08:00"
+  "updated_at": "2027-01-01T08:55:13.145413+08:00"
 }
