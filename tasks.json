@@ -277,6 +277,30 @@
       "draft": null
     },
     {
+      "id": "watch-inmagine-20270102",
+      "type": "watch",
+      "term": "inmagine",
+      "term_cn": "Inmagine",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'inmagine' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-02T08:55:12.952854+08:00",
+      "updated_at": "2027-01-02T08:55:12.952854+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-oraku-20270102",
+      "type": "watch",
+      "term": "oraku",
+      "term_cn": "Oraku",
+      "priority": 55,
+      "status": "pending",
+      "action": "跟踪 'oraku' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-02T08:55:12.952854+08:00",
+      "updated_at": "2027-01-02T08:55:12.952854+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-typesafe-20261020",
       "type": "watch",
       "term": "typesafe",
@@ -3337,6 +3361,30 @@
       "draft": null
     },
     {
+      "id": "watch-ai-hotstuff-20270102",
+      "type": "watch",
+      "term": "ai-hotstuff",
+      "term_cn": "Ai Hotstuff",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'ai-hotstuff' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-02T08:55:12.952854+08:00",
+      "updated_at": "2027-01-02T08:55:12.952854+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-ai-anime-hent-ai-generation-pc-20270102",
+      "type": "watch",
+      "term": "ai-anime-hent-ai-generation-pc",
+      "term_cn": "Ai Anime Hent Ai Generation Pc",
+      "priority": 43,
+      "status": "pending",
+      "action": "跟踪 'ai-anime-hent-ai-generation-pc' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-02T08:55:12.952854+08:00",
+      "updated_at": "2027-01-02T08:55:12.952854+08:00",
+      "draft": null
+    },
+    {
       "id": "watch-hellosays-20261020",
       "type": "watch",
       "term": "hellosays",
@@ -4066,6 +4114,18 @@
       "action": "跟踪 'arcspan' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
       "created_at": "2026-12-30T08:55:14.123093+08:00",
       "updated_at": "2026-12-30T08:55:14.123093+08:00",
+      "draft": null
+    },
+    {
+      "id": "watch-kiolo-20270102",
+      "type": "watch",
+      "term": "kiolo",
+      "term_cn": "Kiolo",
+      "priority": 42,
+      "status": "pending",
+      "action": "跟踪 'kiolo' 趋势 3 天：热度持续上涨则转建页，下跌则关闭任务",
+      "created_at": "2027-01-02T08:55:12.952854+08:00",
+      "updated_at": "2027-01-02T08:55:12.952854+08:00",
       "draft": null
     },
     {
@@ -5910,5 +5970,5 @@
       "closed_reason": "cleanup-2026-10-31: krea dead cluster (decided 2026-10-23)"
     }
   ],
-  "updated_at": "2027-01-01T08:55:13.145413+08:00"
+  "updated_at": "2027-01-02T08:55:12.952854+08:00"
 }
